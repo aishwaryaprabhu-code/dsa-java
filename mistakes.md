@@ -290,6 +290,10 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 1047 again from scratch on Dec 5.
 -------------------------------------------------------------------------------------------------------------
+## Day 23 - Nov 29: LeetCode 206 revisit
+206 re-solved from scratch, without clue.
+
+-----------------------------------------------------------------------------------------------------
 # Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

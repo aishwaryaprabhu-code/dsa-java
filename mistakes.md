@@ -251,7 +251,7 @@ This file is where I write down the mistakes I make and the things I learn while
 - Check for `null` before reading `.val`, or it crashes with a `NullPointerException`.
 
 **Revise:** Group Anagrams on Nov 26 (without looking at the code). Same Tree on Dec 2, from scratch.
------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------
 ## Day 20 - Nov 26: Min Stack revisit, LeetCode 101 Symmetric Tree
 **Mistakes / confusion**
 - 101-> little confused aabout the 2 methods, but i could understand the flow of code.

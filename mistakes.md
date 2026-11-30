@@ -327,4 +327,4 @@ This file is where I write down the mistakes I make and the things I learn while
 13. Check `isEmpty()` before `pop()` or `poll()`.
 15. Compare Strings with `.equals`, never `==`.
 16. `Arrays.sort` has an s, and needs `import java.util.Arrays;`.
-17. Recursion needs two things: a base case, and a return line that builds the answer from the children (and counts the current node).
+17.  Recursion needs two things: a base case, and a return line that builds the answer from the children (and counts the current node).

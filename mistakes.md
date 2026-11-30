@@ -312,6 +312,8 @@ This file is where I write down the mistakes I make and the things I learn while
 --------------------------------------------------------------------------------------------------
 # Rules to remember (read before every session)
 
+## Rules to remember (read before every session)
+
 1. Two Sum: check the map first, then `put`.
 2. Check `null` first, then `length`. Test empty input.
 3. Folder and file names: no spaces, no typos, same capitals every time. In my own programs the file name matches the class name. LeetCode files are named after the problem, and the class stays `Solution`.
@@ -323,8 +325,9 @@ This file is where I write down the mistakes I make and the things I learn while
 9. LeetCode: submit only the solution class. Keep `main` for my own file.
 10. Two pointers that meet: `left < right`. Binary search: `left <= right`.
 11. In binary search, jump with `left = mid + 1` and `right = mid - 1`.
-12. Before coding, write: input, output, the one rule, the first example by hand.
-13. Check `isEmpty()` before `pop()` or `poll()`.
+12. Before coding, write: input, output, the one rule, the first example by hand, and the pattern.
+13. After editing on LeetCode, press Run again before reading the result.
+14. Check `isEmpty()` before `pop()` or `poll()`.
 15. Compare Strings with `.equals`, never `==`.
 16. `Arrays.sort` has an s, and needs `import java.util.Arrays;`.
-17.  Recursion needs two things: a base case, and a return line that builds the answer from the children (and counts the current node).
+17. Recursion needs a base case, and a return line that builds the answer from the children and counts the current node.

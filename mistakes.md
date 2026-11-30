@@ -294,6 +294,22 @@ This file is where I write down the mistakes I make and the things I learn while
 206 re-solved from scratch, without clue.
 
 -----------------------------------------------------------------------------------------------------
+## Day 24 - Nov 30: LeetCode 104 Maximum Depth revisit
+**Mistakes / confusion**
+- I forgot the last line `return 1 + Math.max(leftDepth, rightDepth);`. The `1 +` counts the current node, so without it the depth never grows.
+- [if I needed a clue, write which step]
+
+**Learned**
+- Max depth = 1 + the bigger of the two children's depths. An empty tree (`null`) has depth 0.
+- `maxDepth(root.left)` is a **call** that returns a number, not arithmetic.
+- A one-node tree must give 1. I use this to check the return line.
+- This recursion is DFS (depth-first search): it goes all the way down one side before coming back.
+- Time O(n), space O(h).
+
+**Result:** 104: Accepted, [x] min.
+
+**Revise:** 104 again on Dec 19, after exams.
+--------------------------------------------------------------------------------------------------
 # Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.
@@ -311,3 +327,4 @@ This file is where I write down the mistakes I make and the things I learn while
 13. Check `isEmpty()` before `pop()` or `poll()`.
 15. Compare Strings with `.equals`, never `==`.
 16. `Arrays.sort` has an s, and needs `import java.util.Arrays;`.
+17. Recursion needs two things: a base case, and a return line that builds the answer from the children (and counts the current node).

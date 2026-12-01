@@ -310,7 +310,9 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 104 again on Dec 19, after exams.
 --------------------------------------------------------------------------------------------------
-# Rules to remember (read before every session)
+## Day 25 - Dec 1: LeetCode 226 revisit
+226 re-solved from scratch. 
+--------------------------------------------------------------------------------------------------
 
 ## Rules to remember (read before every session)
 

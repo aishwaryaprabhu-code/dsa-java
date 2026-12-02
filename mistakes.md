@@ -313,6 +313,18 @@ This file is where I write down the mistakes I make and the things I learn while
 ## Day 25 - Dec 1: LeetCode 226 revisit
 226 re-solved from scratch. 
 --------------------------------------------------------------------------------------------------
+## Day 26 - Dec 2: LeetCode 100 and 101 revisit
+**Mistakes / confusion**
+- 100,101 revisited.
+
+**Learned**
+- Same Tree: both `null` means true, only one `null` means false, different values means false, otherwise check left and right with `&&`.
+- Symmetric Tree: same idea, but cross over (`a.left` with `b.right`), using a helper method on two nodes.
+- Check for `null` before reading `.val`.
+
+**Revise:** 100 and 101 again on Dec 19.
+-------------------------------------------------------------------------------------
+
 
 ## Rules to remember (read before every session)
 

@@ -324,8 +324,18 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 100 and 101 again on Dec 19.
 -------------------------------------------------------------------------------------
+## Day 27 - Dec 3: LeetCode 704 and 35 revisit
+**Mistakes / confusion**
+- 704: accepted 
+- 35: accepted 
 
+**Learned**
+- Binary search: `while (left <= right)`, `mid = left + (right - left) / 2`, jump with `mid + 1` and `mid - 1`.
+- Search Insert Position: the same code, but return `left` at the end.
+- Binary search is Divide and Conquer: T(n) = T(n/2) + 1 = O(log n).
 
+**Revise:** 704 and 35 again on Dec 19.
+--------------------------------------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

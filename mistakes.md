@@ -336,6 +336,16 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 704 and 35 again on Dec 19.
 --------------------------------------------------------------------------------------------------------
+## Day 28 - Dec 4: LeetCode 112 revisit
+112 re-solved. [accepted]
+
+-----------------------------------------------------------------------------------------
+## Day 29 - Dec 5: LeetCode 1047 redo
+1047 re-solved. [needed a clue]
+
+**Revise:** 1047 again on 25 dec.
+
+------------------------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

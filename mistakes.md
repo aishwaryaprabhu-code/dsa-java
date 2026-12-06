@@ -346,6 +346,19 @@ This file is where I write down the mistakes I make and the things I learn while
 **Revise:** 1047 again on 25 dec.
 
 ------------------------------------------------------------------------------------------
+## Day 30 - Dec 6: LeetCode 1 Two Sum revisit
+**Mistakes / confusion**
+- Should still understand hashmap .
+
+**Learned**
+- Check the map **first**, then `put`, so a number can't pair with itself.
+- The complement is `target - current`.
+
+**Result:** 1: [Accepted]
+
+**Revise:** 1 and 49 again on Dec 19.
+
+----------------------------------------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

@@ -359,6 +359,10 @@ This file is where I write down the mistakes I make and the things I learn while
 **Revise:** 1 and 49 again on Dec 19.
 
 ----------------------------------------------------------------------------------------------------------
+## Day 31 - Dec 7: revist container with most water
+**Result** accepted.
+
+-----------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

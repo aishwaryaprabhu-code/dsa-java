@@ -363,6 +363,33 @@ This file is where I write down the mistakes I make and the things I learn while
 **Result** accepted.
 
 -----------------------------------------------------------------------------
+## Day 32 - Dec 11: LeetCode 219 Contains Duplicate II
+**Mistakes / confusion**
+- needed hint 
+
+**Learned**
+- Pattern: hashing. Keep a HashMap of each number to the last position I saw it.
+- For each number: if it is in the map and `i - last.get(nums[i]) <= k`, return true. Then update the map with the current position.
+- Time O(n), space O(n). The brute force with two nested loops is O(n^2).
+- New method for new problems: write the five lines (input, output, rule, example, pattern), brute force first, struggle 25 minutes, then ask for hints in levels, never code first.
+
+**Revise:** 219 again on Dec 14, from scratch.
+------------------------------------------------------------------------------------------------
+
+## Day 33 - Dec 12: LeetCode 3 Longest Substring Without Repeating Characters
+**Mistakes / confusion**
+- I knew the approach but couldnt solve it i needed a hint
+
+**Learned**
+- Pattern: sliding window with a HashSet. The window runs from `left` to `right`.
+- Move `right` forward. If the new letter is already in the set, remove letters from the left with a `while` loop until it is not. Then add it and update the best length.
+- Window length is `right - left + 1`, because both ends count.
+- Time O(n), space O(k), where k is the number of different letters.
+- Test cases: `"abcabcbb"` gives 3, `"bbbbb"` gives 1, `"pwwkew"` gives 3, `""` gives 0.
+
+
+**Revise:** 3 again on Dec 14, from scratch, with only the idea.
+-------------------------------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.
@@ -382,3 +409,5 @@ This file is where I write down the mistakes I make and the things I learn while
 15. Compare Strings with `.equals`, never `==`.
 16. `Arrays.sort` has an s, and needs `import java.util.Arrays;`.
 17. Recursion needs a base case, and a return line that builds the answer from the children and counts the current node.
+18. For a new problem, write the five lines and the brute force before I code, and ask for hints in levels.
+19. Sliding window: shrink the window with `while`, not `if`, and the length is `right - left + 1`.

@@ -390,6 +390,19 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 3 again on Dec 14, from scratch, with only the idea.
 -------------------------------------------------------------------------------------------------
+## Day 34 - Dec 13: LeetCode 567 Permutation in String
+**Mistakes / confusion**
+- I was confused about how the sliding window works here: why the window has a fixed size, and how to update it as it moves.
+
+**Learned**
+- This is a **fixed-size** sliding window. The window is always as wide as `s1`. (In LeetCode 3 the window grew and shrank, but here it stays the same width.)
+- Keep two 26-box count arrays: `need` for `s1`, and `window` for the current part of `s2`.
+- Each slide does three things: add the new letter on the right, remove the old letter on the left, then compare the two arrays with `Arrays.equals`.
+- Time O(n), space O(1), because the arrays are always 26 long.
+
+**Revise:** 567 again on Dec 16, from scratch.
+---------------------------------------------------------------------------------
+
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

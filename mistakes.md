@@ -415,6 +415,19 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 567, 3 and 219 again on Dec 21.
 ------------------------------------------------------------------------------------------
+## Day 36 - Dec 15: LeetCode 560 Subarray Sum Equals K
+**Mistakes / confusion**
+- was confused about the count.put(0, 1).
+- and also the sum - k calculation was confusing
+
+**Learned**
+- Prefix sum plus a HashMap of how often each prefix sum appeared. `sum - k` is the prefix I am looking for.
+- Start the map with `{0: 1}`. Negative numbers rule out a sliding window.
+- Time O(n), space O(n).
+
+**Revise:** 560 on Dec 22, from scratch.
+-----------------------------------------------------------------------------------------
+
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

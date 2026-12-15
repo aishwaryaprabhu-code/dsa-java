@@ -402,7 +402,19 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 567 again on Dec 16, from scratch.
 ---------------------------------------------------------------------------------
+## Day 35 - Dec 14: Redo LeetCode 3 and 219 alone
+**Mistakes / confusion**
+- 219: little hint was needed.
+- 3: good, no confusion
 
+**Learned**
+- 219: HashMap of each number to its last position. If it is in the map and `i - last <= k`, return true. Update the position every time.
+- 3: sliding window with a HashSet. Shrink with `while` (not `if`) until the new letter is not in the set. The length is `right - left + 1`.
+- A redo with no code in front of me shows what I really know.
+
+
+**Revise:** 567, 3 and 219 again on Dec 21.
+------------------------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

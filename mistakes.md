@@ -428,6 +428,18 @@ This file is where I write down the mistakes I make and the things I learn while
 **Revise:** 560 on Dec 22, from scratch.
 -----------------------------------------------------------------------------------------
 
+## Day 37 - Dec 16: LeetCode 567 redo and LeetCode 238
+**Mistakes / confusion**
+- 567: the hint level 1.
+- 238: the hint level 2.
+
+**Learned**
+- 567: a fixed window with two count arrays. Add the new letter, remove the old, compare.
+- 238: answer[i] = left product times right product. Two passes, no division.
+
+**Revise:** 238 and 560 again on Dec 23.
+-------------------------------------------------------------------------------------------------------------
+
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

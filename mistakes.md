@@ -439,7 +439,16 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 238 and 560 again on Dec 23.
 -------------------------------------------------------------------------------------------------------------
+# Day 38 - Dec 17: LeetCode 128 Longest Consecutive Sequence
+**Mistakes / confusion**
+- the loops was confusing 
 
+**Learned**
+- Put everything in a HashSet. A number starts a run only if `n - 1` is not in the set. Count upward from there.
+- O(n), because each number is counted in only one run.
+
+**Revise:** 128 again on Dec 24.
+--------------------------------------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

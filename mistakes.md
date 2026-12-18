@@ -449,6 +449,16 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 128 again on Dec 24.
 --------------------------------------------------------------------------------------------------------
+## Day 39 - Dec 18: LeetCode 560 redo
+**Mistakes / confusion**
+- i forgot to put map.put(0, 1) 
+
+**Learned**
+- Prefix sum plus a HashMap of counts. Look for `sum - k`. Start the map with `{0: 1}`.
+- No sliding window, because the numbers can be negative.
+
+**Revise:** 560, 238 and 128 together on Dec 25.
+------------------------------------------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

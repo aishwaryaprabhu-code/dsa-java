@@ -459,6 +459,19 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 560, 238 and 128 together on Dec 25.
 ------------------------------------------------------------------------------------------------------------
+## Day 40 - Dec 19: LeetCode 74 Search a 2D Matrix
+**Mistakes / confusion**
+- hint needed couldnt solve on my own
+
+**Learned**
+- The matrix is sorted row by row, so I can treat it as one long sorted list with `rows * cols` items.
+- For a position `mid`: row = `mid / cols`, column = `mid % cols`.
+- Then it is a normal binary search: `left <= right`, `left = mid + 1`, `right = mid - 1`.
+- Time O(log(rows * cols)), space O(1).
+
+**Revise:** 74 on Dec 26, from scratch.
+
+-----------------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

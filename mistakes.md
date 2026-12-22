@@ -472,6 +472,16 @@ This file is where I write down the mistakes I make and the things I learn while
 **Revise:** 74 on Dec 26, from scratch.
 
 -----------------------------------------------------------------------------------
+## Day 41 - LeetCode 153 Find Minimum in Rotated Sorted Array (write after you do it)
+**Mistakes / confusion**
+- i was confused why we return nums[left]. 
+
+**Learned**
+- Binary search with `left < right`. If `nums[mid] > nums[right]`, the minimum is on the right (`left = mid + 1`). Otherwise `right = mid`, because `mid` could be the answer.
+
+**Revise:** 153 on Dec 28.
+-----------------------------------------------------------------------------------------------------------
+
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

@@ -481,7 +481,16 @@ This file is where I write down the mistakes I make and the things I learn while
 
 **Revise:** 153 on Dec 28.
 -----------------------------------------------------------------------------------------------------------
+## Day 42 - Dec 22: LeetCode 141 Linked List Cycle
+**Mistakes / confusion**
+- needed hint 
 
+**Learned**
+- A slow pointer moves 1 step and a fast one moves 2. If there is a cycle, the fast one catches the slow one. If the fast one reaches `null`, there is none.
+- Check `fast != null && fast.next != null` in that order. O(n) time and O(1) space, against a HashSet's O(n) space.
+
+**Revise:** 141 on Dec 29.
+-------------------------------------------------------------------------------------------
 ## Rules to remember (read before every session)
 
 1. Two Sum: check the map first, then `put`.

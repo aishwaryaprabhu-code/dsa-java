@@ -472,7 +472,7 @@ This file is where I write down the mistakes I make and the things I learn while
 **Revise:** 74 on Dec 26, from scratch.
 
 -----------------------------------------------------------------------------------
-## Day 41 - LeetCode 153 Find Minimum in Rotated Sorted Array (write after you do it)
+## Day 41 - LeetCode 153 Find Minimum in Rotated Sorted Array.
 **Mistakes / confusion**
 - i was confused why we return nums[left]. 
 
